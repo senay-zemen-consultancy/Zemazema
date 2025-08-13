@@ -1,0 +1,107 @@
+body{
+    background-image: url("https://i.postimg.cc/L8HmPBRL/IMG-20250813-144125-926.jpg");
+}
+#body1{
+    background-image: url("https://i.postimg.cc/L8HmPBRL/IMG-20250813-144125-926.jpg");
+backdrop-filter: blur(5px);
+}
+#div{
+    backdrop-filter: blur(5px);
+    text-align: center;
+    border-style: solid;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px black ;
+}
+#kg , #hight  , #wereda , #kebele , #sex , #age , #kelel{
+     width: 70px;
+}
+#place{
+    width: 120px;
+}
+input{
+    background-color: transparent;
+    height: 25px;
+    font-size: 17px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-color: black;
+}
+label{
+    font-size: 20px;
+}
+#box{
+    background-color: indianred;
+    border-style: solid;
+    border-radius: 20px;
+    box-shadow: 0 0 10px white;
+    width: 337px;
+    height: 110px;
+    align-content: center;
+    margin-left: 0.5px;
+}
+#submit{
+    margin-top: 50px;
+    height: 50px;
+    width: 100px;
+    border-radius: 20px;
+    margin-right: 200px;
+    background-color: black;
+    color: white;
+    box-shadow: 0 0 5px black;
+}
+#submit:active{
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 5px black;
+}
+h1,h2,h3,h4{
+    backdrop-filter: blur(5px);
+}
+#submitBtn{
+    margin-top: 100px;
+}
+#submitBtn,button{
+    font-size: 17px;
+    margin-left: 118px;
+    border: none;
+    background-color: black;
+    color: white;
+    box-shadow: 0 0 5px black;
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+}
+button:active{
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 5px black;
+}
+#welb{
+    text-align: center;
+    margin-left: 30px;
+    width: 280px;
+    height: 130px;
+    backdrop-filter: blur(5px);
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0 0 5px black;
+}
+h1,h2,h3,h4,p{
+    font-family: "Kite One", sans-serif;
+}
+#h{
+    color: black;
+}
+#password{
+    border-width: 3px;
+    box-shadow: 0px 0px 5px black;
+    border-radius: 10px;
+    height: 40px;
+    border-style: solid;
+    margin-left: 50px;
+    text-align: center;
+}
+#passs{
+    margin-left: 90px;
+}

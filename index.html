@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="for.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Kite+One&family=Love+Ya+Like+A+Sister&display=swap" rel="stylesheet">
+    <title>ወደ ካናዳ ፕሮሰስ ለመጀመር የሚሞላ ፎርም</title>
+    <script>
+    // Check if form was submitted before
+    if (localStorage.getItem("formSubmitted") === "true") {
+        window.location.href = "https://lovat-alpha.vercel.app/"; // redirect to 'Already Submitted' page
+    }
+</script>
+
+
+
+
+</head>
+
+<body id="body1">
+    <h2 id="h">በቅድሚያ የማክበር ሰላምታችንን እያቀረብን የካናዳ መንግስት አዲስ ባወጣው መግለጫ መሰረት ከፍተኛ የሰው ሀይል እንደሚያስፈልጋት እንደግለፀች ይታወቃል።<br> በዚህ መሰረት አቶ/ወሮ _______________ ከዚህ በወጣው መግለጫ መሰረት በሳቢና ኤሀንሲ በ አቶ መስፍን አማካኝነት ተመዝጋቢ ሁኜ ቀርቢያለሁ ስለሆነም በኢትዮጵያዊነቴ በመንግስት እርዳታ ወደ ካናዳ ለመሄድ መስማማቴን ከዚህ በታች በሞላሁት ፎርም አስቀምጫለሁ</h2>
+   
+ <br>
+ <br>
+ <br>
+  <br>
+   <hr>
+ <br>
+
+ <br>
+    
+    <form id="myForm" onsubmit="return handleSubmit(event)">
+<h3> 1.የተመዝጋቢው ማንነት</h3>
+  <div id="div">
+      <br>
+      <div id="box">
+  <label for="name">ሙሉ ስም</label>
+ <br>
+ <br>
+  <input id="name" type="text" required placeholder="ሙሉ ስም">
+       <br>
+       <br>
+      </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+    <label for="place">አድራሻ</label>
+ <br>
+ <br>
+  <input id="place" type="text" required placeholder="አድራሻ">
+ <br>
+ <br>
+  </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+    <label for="wereda">ወረዳ</label>
+ <br>
+ <br>
+  <input id="wereda" type="text" required placeholder="ወረዳ">
+ <br>
+ <br>
+  </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+    <label for="kebele">ቀበሌ</label>
+ <br>
+ <br>
+  <input id="kebele" type="text" required placeholder="ቀበሌ">
+  <br>
+  <br>
+  </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+    <label for="zegenet">ዜግነት</label>
+    <br>
+    <br>
+  <input id="zegenet" type="text" required placeholder="ዜግነት">
+  <br>
+  <br>
+  </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+    <label for="sex">ፆታ</label>
+     <br>
+     <br>
+  <input id="sex" type="text" required placeholder="ፆታ">
+ <br>
+ <br>
+  </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+   <label for="age">እድሜ</label>
+   <br>
+   <br>
+   <input id="age" type="text" required placeholder="እድሜ">
+ <br>
+ <br>
+  </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+   <label for="yetwldz">የትውልድ ዘመን </label>
+   <br>
+   <br>
+ <input id="yetwldz" type="date" required placeholder="የትውልድ ዘመን">
+ <br>
+ <br>
+  </div>
+ <br>
+ <br>
+ <div id="box">
+     <br>
+  <label for="yetwldb">የትውልድ ቦታ</label>
+ <br>
+ <br>
+ <input id="yetwldb" type="text" required placeholder="የትውልድ ቦታ">
+ <br>
+ <br>
+ </div>
+ <br>
+ <br>
+ <div id="box">
+     <br>
+  <label for="job">የመተዳደሪያ የስራ አይነት</label>
+  <br>
+  <br>
+ <input id="job" type="text" required placeholder="የመተዳደሪያ የስራ አይነት">
+ <br>
+ <br>
+ </div>
+ <br>
+ <br>
+ <div id="box">
+     <br>
+  <label for="date">ፎርሙ የተሞላበት ቀን</label>
+  <br>
+  <br>
+ <input id="date" type="date" required placeholder="ፎርም የተሞላበት ቀን">
+ <br>
+ <br>
+ </div>
+ <br>
+ <br>
+ <div id="box">
+     <br>
+  <label for="kg">ክብደት</label>
+  <br>
+  <br>
+ <input id="kg" type="text" required placeholder="ክብደት">
+ <br>
+ <br>
+ </div>
+ <br>
+ <br>
+ <div id="box">
+     <br>
+  <label for="hight">ቁመት</label>
+  <br>
+  <br>
+  <input id="hight" type="text"  required placeholder="ቁመት">
+ <br>
+ <br>
+ </div>
+  <br>
+  <br>
+  <div id="box">
+      <br>
+   <label for="number">ስልክ ቁጥር</label>
+   <br>
+   <br>
+  <input id="number" type="number" required placeholder="ስልክ ቁጥር">
+  <br>
+  <br>
+  </div>
+  <br>
+ 
+ </div>
+  <br>
+<hr>
+        <br>
+ 
+ 
+ 
+ 
+ <h3> 2.የቅርብ ተጠሪ ወይም የተያዥ </h3>
+<div id="div">
+    <br>
+    <div id="box">
+        <br>
+        <label for="name">ሙሉ ስም</label>
+        <br>
+        <br>
+        <input id="name" type="text" required placeholder="ሙሉ ስም">
+        <br>
+        <br>
+    </div>
+    <br>
+    <br>
+    <div id="box">
+        <br>
+        <label for="place">አድራሻ</label>
+        <br>
+        <br>
+        <input id="place" type="text" required placeholder="አድራሻ">
+        <br>
+        <br>
+    </div>
+    <br>
+    <br>
+    <div id="box">
+        <br>
+        <label for="kelel">ክልል</label>
+        <br>
+        <br>
+        <input id="kelel" type="text" required placeholder="ክልል">
+        <br>
+        <br>
+    </div>
+    <br>
+    <br>
+    <div id="box">
+        <br>
+        <label for="wereda">ወረዳ</label>
+        <br>
+        <br>
+        <input id="wereda" type="text" required placeholder="ወረዳ" >
+        <br>
+        <br>
+    </div>
+
+<h3>የተመዝጋቢው ፊርማ</h3>
+<canvas id="signature1" width="300" height="150" style="border:1px solid #000; background-color: white;"></canvas>
+<br>
+<button type="button" onclick="clearSignature(1)">Clear</button>
+<input type="hidden" id="signatureData1" name="signatureData1" required>
+
+<h3>የተያዥ ፊርማ</h3>
+<canvas id="signature2" width="300" height="150" style="border:1px solid #000; background-color: white;"></canvas>
+<br>
+<button type="button" onclick="clearSignature(2)">Clear</button>
+<input type="hidden" id="signatureData2" name="signatureData2" required>
+
+ 
+ <input id="submitBtn" type="submit" value="Submit">
+ </form>
+  <br>
+        <br>
+
+  <script src="for.js"></script> 
+</body>
+</html>
